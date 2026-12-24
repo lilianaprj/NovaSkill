@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primitive palette */
+    --paper-50: oklch(0.976 0.008 105);
+    --paper-100: oklch(0.948 0.011 105);
+    --ink-900: oklch(0.235 0.025 260);
+    --ink-700: oklch(0.36 0.025 260);
+    --ink-500: oklch(0.49 0.022 260);
+    --cobalt-50: oklch(0.952 0.018 260);
+    --cobalt-200: oklch(0.835 0.047 260);
+    --cobalt-400: oklch(0.60 0.095 260);
+    --cobalt-600: oklch(0.39 0.13 262);
+
+    /* Semantic palette */
+    --surface-page: var(--paper-50);
+    --surface-raised: var(--paper-50);
+    --surface-selected: var(--cobalt-50);
+    --text-primary: var(--ink-900);
+    --text-secondary: var(--ink-700);
+    --text-muted: var(--ink-500);
+    --action-primary: var(--cobalt-600);
+    --action-hover: var(--ink-900);
+    --border-subtle: var(--cobalt-200);
+    --border-strong: var(--ink-700);
+
+    /* shadcn compatibility */
+    --background: 60 11% 97%;
+    --foreground: 240 14% 16%;
+    --card: 60 11% 97%;
+    --card-foreground: 240 14% 16%;
+    --popover: 60 11% 97%;
+    --popover-foreground: 240 14% 16%;
+    --primary: 230 54% 32%;
+    --primary-foreground: 60 11% 97%;
+    --secondary: 230 28% 93%;
+    --secondary-foreground: 240 14% 16%;
+    --muted: 230 28% 93%;
+    --muted-foreground: 240 7% 40%;
+    --accent: 230 28% 93%;
+    --accent-foreground: 240 14% 16%;
+    --destructive: 240 14% 16%;
+    --destructive-foreground: 60 11% 97%;
+    --border: 230 28% 82%;
+    --input: 230 28% 82%;
+    --ring: 230 54% 32%;
+    --radius: 0.1875rem;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-subtle);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    background: var(--surface-page);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background-color: var(--surface-page);
+    background-image:
+      linear-gradient(oklch(0.39 0.13 262 / 0.022) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.39 0.13 262 / 0.018) 1px, transparent 1px);
+    background-size: 4px 4px, 4px 4px;
+    color: var(--text-primary);
+    font-family: 'Onest', 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input,
+  summary,
+  a {
+    font: inherit;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--cobalt-600);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--cobalt-200);
+    color: var(--ink-900);
+  }
+}
